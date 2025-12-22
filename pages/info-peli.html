@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cines Lumen</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+<!--navbar-->
+    <header>
+        <nav class="navbar-menu glassefect">
+            <a href="../index.html">
+               <div class="navbar-logo">
+                    <img src="../image/logolumen3.png" alt="logo">
+               </div> 
+            </a>
+
+            <div class="navbar-links-container">
+                <a class="nav-link" href="../index.html">Cartelera</a>
+                <a class="nav-link" href="#">Candy Store</a>
+                <a class="nav-link" href="#">Cines</a>
+            </div>
+
+            <div class="navbar-actions">
+                <div class="icon-container">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <div class="icon-container">
+                    <a href="./pages/login.html" class="login-link"> <i class="fa-regular fa-user"></i></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+<!--card de pelicula info-->
+    <main>
+        <section class="card-info-container">
+            <div class="movie-card-info">
+            
+                <div class="poster-col">
+                    <img src="../image/poster_1_info.png" alt="Poster Película">
+                    </div>
+
+                <div class="info-col">
+                    <h1 class="movie-title">Teléfono negro 2</h1>
+                    
+                    <p class="movie-description">Secuela de “Black Phone”. El Raptor quiere vengarse de Finn desde la tumba y escoge como objetivo a Gwen, su hermana pequeña. Gwen, una adolescente de 15 años con mucho carácter, empieza a recibir llamadas de un teléfono negro en sueños, acompañadas de inquietantes visiones de algo o alguien acechando a tres chicos en el campamento de invierno de Alpine Lake. Decidida a resolver el misterio y a acabar con el tormento de su hermano, Gwen convence a Finn para ir al campamento durante una tormenta de nieve. Juntos, los dos hermanos deberán enfrentarse a un asesino aún más poderoso desde la muerte.</p>
+
+                    <div class="tags-container">
+                        <span class="tag-yellow">Terror</span>
+                        <span class="tag-yellow">+16</span>
+                    </div>
+                </div>
+
+                <div class="details-col">
+                    <div class="detail-row">
+                        <span class="label">Formatos:</span>
+                        <span class="value">2D - 2D XTREMO</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="label">Duración:</span>
+                        <span class="value">01:54 hs</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="label">Idiomas:</span>
+                        <span class="value">Castellano - Ingles sub</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="label">Fecha de estreno:</span>
+                        <span class="value">16 octubre - 2025</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="label">Director - actores:</span>
+                        <span class="value">Scott Derrickson - Ethan Hawke</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+<!--informacion de funcion-->
+        <section class="schedule-container">
+        
+            <div class="schedule-header">
+                <h1>Horarios en <span class="highlight-blue">Canning</span></h1>
+                <p class="address">Dirección: Formosa 653 Canning, Ezeiza (Shopping Las Toscas).</p>
+            </div>
+
+            <div class="dropdown-filters">
+                <button class="filter-btn">
+                    <span class="filter-text">Formato ▼</span> 
+                </button>
+                <button class="filter-btn">
+                    <span class="filter-text">Idioma ▼</span>  
+                </button>
+            </div>
+
+            <div class="date-selector">
+                <button class="date-btn selected">
+                    <span class="day-name">Hoy</span>
+                    <span class="day-num">15/12</span>
+                </button>
+
+                <button class="date-btn">
+                    <span class="day-name">Mar</span>
+                    <span class="day-num">16/12</span>
+                </button>
+
+                <button class="date-btn">
+                    <span class="day-name">Mie</span>
+                    <span class="day-num">17/12</span>
+                </button>
+
+                <button class="date-btn">
+                    <span class="day-name">Jue</span>
+                    <span class="day-num">18/12</span>
+                </button>
+
+                <button class="date-btn">
+                    <span class="day-name">Vie</span>
+                    <span class="day-num">19/12</span>
+                </button>
+
+                <button class="date-btn">
+                    <span class="day-name">Sab</span>
+                    <span class="day-num">20/12</span>
+                </button>
+
+                <button class="date-btn">
+                    <span class="day-name">Dom</span>
+                    <span class="day-num">21/12</span>
+                </button>
+            </div>
+        </section>
+
+        <section>
+            <div class="legend-container">
+                <h4 class="seat-legend">Disponibilidad de butacas:</h4>
+                <div class="legend-item"><div class="dot-green"></div> Alta</div>
+
+                <div class="legend-item"><div class="dot-yellow"></div> Media</div>
+
+                <div class="legend-item"><div class="dot-red"></div> Baja</div>
+
+                <div class="legend-item"><div class="dot-grey"></div> Completa</div>
+            </div>
+
+            <div class="format-group">
+                <h3 class="format-title">2D - Castellano</h3>
+                <div class="time-buttons-row">
+                    <button class="time-btn">
+                        13:30 hs <span class="dot green"></span>
+                    </button>
+                    <button class="time-btn selected">
+                        15:45 hs <span class="dot green"></span>
+                    </button>
+                    <button class="time-btn">
+                        18:00 hs <span class="dot yellow"></span>
+                    </button>
+                    <button class="time-btn">
+                        20:20 hs <span class="dot red"></span>
+                    </button>
+                </div>
+                
+                <h3 class="format-title">2D XTREMO - Castellano</h3>
+                <div class="time-buttons-row">
+                    <button class="time-btn">
+                        13:00 hs <span class="dot green"></span>
+                    </button>
+                    <button class="time-btn">
+                        15:20 hs <span class="dot green"></span>
+                    </button>
+                    <button class="time-btn">
+                        17:50 hs <span class="dot grey"></span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="purchase-btn">
+                <a href="../pages/entradas.html">
+                    <button class="btn-buy">Comprar entradas</button>
+                </a>
+            </div>
+
+        </section>
+
+<!--footer-->
+        <footer class="lumen-footer">
+    
+            <div class="footer-container">
+                <div class="footer-column brand-column">
+                    <img src="../image/logolumen3.png" alt="LUMEN Logo" class="footer-logo">
+                    <p class="brand-slogan">Experimenta las películas como nunca antes.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h6 class="column-title">Películas</h6>
+                    <ul class="footer-links">
+                        <li><a href="./index.html">Cartelera</a></li>
+                        <li><a href="#">Preventa</a></li>
+                        <li><a href="#">Próximos estrenos</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h6 class="column-title">Información</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Sobre nosotros</a></li>
+                        <li><a href="#">Términos y condiciones</a></li>
+                        <li><a href="#">Privacidad</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h6 class="column-title">Soporte</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Contacto</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Ayuda</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column social-column">
+                    <h6 class="column-title">Seguinos</h6>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2025 Cines Lumen. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+    </main>
+</body>
+</html>
