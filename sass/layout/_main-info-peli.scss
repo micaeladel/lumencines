@@ -1,0 +1,70 @@
+/*Informacion de funcion*/
+.schedule-container {
+    margin: 30px 76px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.dropdown-filters {
+    display: flex;
+    gap: 20px;
+}
+
+
+/*Butacas*/
+.legend-container {
+    display: flex;           
+    flex-direction: row;     
+    gap: 20px;               
+    padding: 30px 0px 10px 76px;          
+}
+
+/*Puntos de colores*/
+.dot-green { 
+    width: 10px;
+    height: 10px;
+    margin-top: 5px;
+    border-radius: 50%; 
+    background-color: green; 
+}
+
+.dot-yellow { 
+    width: 10px;
+    height: 10px;
+    margin-top: 5px;
+    border-radius: 50%; 
+    background-color: #FDD835; 
+}
+
+.dot-red { 
+    width: 10px;
+    height: 10px;
+    margin-top: 5px;
+    border-radius: 50%; 
+    background-color: red; 
+}
+
+.dot-grey { 
+    width: 10px;
+    height: 10px;
+    margin-top: 5px;
+    border-radius: 50%; 
+    background-color: grey; 
+}
+
+
+/*Grilla de horarios*/
+.format-group {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0px 10px 76px;
+    gap: 30px;
+}
+
+.time-buttons-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}

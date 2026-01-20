@@ -1,0 +1,128 @@
+/*Grid principal (Columna izquierda)*/
+.tickets-section h1 {
+    margin: 0;
+    color: #333333;
+    font-size: 32px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+}
+
+.tickets-section .subtitle {
+    color: #666;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    margin-bottom: 40px;
+}
+
+.category-group h3 {
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    margin-bottom: 15px; 
+}
+
+/*Cards entradas*/
+.ticket-name {
+    color: #333;
+    font-size: 12px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+}
+
+.ticket-desc {
+    color: #333;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    margin-top: 4px;
+}
+
+/*Box contador entradas*/
+.ticket-counter {
+    display: grid;
+    grid-template-columns: auto auto auto; 
+    align-items: center;
+    color: #333;
+    font-size: 16px;
+    font-family: 'Inter', sans-serif;
+    gap: 12px;
+    font-weight: 700;
+}
+
+/*Grid principal (Columna derecha)*/
+.summary-card h4 {
+    color: #333;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/*Resumen de la pelicula y entradas*/
+.detail-block .label {
+    display: block;
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+}
+
+.detail-block .value {
+    align-content: start; 
+    color: #333;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    margin: 2px;
+}
+
+/*Entradas Seleccionadas*/
+.selected-items h4 {
+    color: #333;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    margin: 10px 0px;
+}
+
+.item-row {
+    display: grid;
+    border-bottom: 1px solid #0062CC;
+    grid-template-columns: 1fr auto;
+    color: #333;
+    font-size: 13px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    margin-bottom: 10px;
+}
+
+/*Footer del resumen de entradas*/
+.total-row {
+    display: grid;
+    border-bottom: 1px solid #0062CC;
+    grid-template-columns: 1fr auto; 
+    align-items: center;
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    margin-bottom: 20px;
+}
+
+.btn-continue {
+    background-color: #0062CC;
+    color: #F8F8F4;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    border: none;
+    width: 100%;
+    padding: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+

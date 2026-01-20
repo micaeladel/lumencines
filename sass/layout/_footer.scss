@@ -1,0 +1,106 @@
+.lumen-footer {
+    background-color: #F9F9F9; 
+    color: #333333;
+    font-family: 'Inter', sans-serif;
+    padding-top: 60px;
+    border-top: 1px solid #E5E5E5; 
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto 76px;
+    padding: 0 40px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1.5fr; 
+    gap: 76px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+}
+
+.footer-logo {
+    width: 120px; 
+    height: auto;
+    margin-bottom: 16px;
+    gap: 76px;
+}
+
+.brand-slogan {
+    font-size: 14px;
+    color: #666666;
+    line-height: 1.5;
+    margin: 0;
+    gap: 76px;
+}
+
+.column-title {
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+    color: #333333;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #666666; 
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #0062CC;
+}
+
+.social-icons {
+    display: flex;
+    gap: 16px;
+}
+
+.social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+    border-radius: 50%; 
+    color: #333333;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    background-color: #E5F1FF;
+    color: #0062CC;
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    margin-top: 60px;
+    padding: 24px 0;
+    text-align: center;
+    border-top: 1px solid #E5E5E5;
+    background-color: #F2F2F2;
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-size: 12px;
+    color: #888888;
+}

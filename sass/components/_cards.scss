@@ -1,0 +1,156 @@
+/*Index (info de peliculas)*/
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 350px);
+    gap: 76px;
+    justify-content: center;
+    margin: 0 auto 76px auto;
+}
+
+.movie-card:hover {
+    transform: scale(1.03) translateY(-10px);
+    box-shadow: 0 20px 40px #00000066;
+  
+}
+
+.movie-poster {
+    width: 100%;
+    height: 444px; 
+    object-fit: cover;
+    display: block;
+}
+
+/*Entradas*/
+/*Info de tickets*/
+.tickets-grid-1col {
+    display: grid;
+    grid-template-columns: 1fr; 
+    max-width: 340px; 
+}
+
+.tickets-grid-2col {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 700px; 
+    gap: 20px;
+}
+
+.ticket-card {
+    display: block;
+    cursor: pointer;
+    user-select: none; 
+}
+
+.ticket-trigger {
+    display: none;
+}
+
+.ticket-visual {
+    background-color: #F8F8F4;
+    border-radius: 12px;
+    padding: 15px 20px;
+    display: grid;
+    grid-template-columns: 1fr auto; 
+    align-items: center; 
+    border: 2px solid transparent; 
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.ticket-info {
+    display: grid;
+    gap: 0;
+}
+
+/*Resumen de pelicula-tickets*/
+.summary-card {
+    background-color: #F8F8F4;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    position: sticky;
+    top: 20px;
+    display: grid; 
+    align-content: start;
+}
+
+/*Info-peli*/
+/*Informacion de pelicula*/
+.card-info-container {
+    padding-top: 120px; 
+    display: flex;
+    justify-content: center;
+    padding-bottom: 50px;
+    background-color: #F8F8F4;
+}
+
+/*Columna 1-poster*/
+.poster-col {
+    flex: 0 0 300px; 
+    position: relative;
+    padding: 20px; 
+}
+
+.poster-col img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+/*Columna 2-descripcion-peli*/
+.info-col {
+    flex: 1.5; 
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    position: relative; 
+}
+
+.info-col::after {
+    content: "";           
+    position: absolute;    
+    right: 0;              
+    width: 2px;            
+    background-color: #0062CC; 
+    height: 80%;          
+    top: 50%;             
+    transform: translateY(-50%); 
+}
+
+.tags-container { /*Etiquetas-info-peli*/
+    display: flex;
+    gap: 10px;
+}
+
+/*Columna 3-detallepeli*/
+.details-col {
+    flex: 1; 
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid #0062CC;
+    font-size: 0.95rem;
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.label {
+    color: #333333;
+    font-weight: 600;
+}
+
+.value {
+    color: #666;
+    text-align: right;
+}

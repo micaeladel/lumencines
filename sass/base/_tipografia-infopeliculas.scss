@@ -1,0 +1,107 @@
+/*Card informacion de pelicula*/
+.movie-card-info {
+    display: flex; 
+    background-color: #F8F8F4; 
+    color: #333333;
+    border-radius: 20px;
+    overflow: hidden;
+    max-width: 1200px;
+    width: 90%;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    font-family: 'Inter', sans-serif; 
+}
+
+.movie-title {
+    margin-top: 0;
+    font-weight: 600;
+    margin-bottom: 20px;
+    font-size: 32px;
+    color: #333333;
+    font-family: 'Inter', sans-serif; 
+}
+
+.movie-description {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 30px;
+    flex-grow: 1;
+}
+
+.tag-yellow { /*etiquetas de genero y edad para ver la pelicula*/
+    background-color: #004999; 
+    color: #F8F8F4; 
+    padding: 5px 15px;
+    border-radius: 10px;
+    font-weight: 500;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+}
+
+/*Informacion de funcion*/
+.schedule-header h1 {
+    font-size: 32px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    color: #333333;
+    margin: 0 0 10px 0;
+}
+
+.highlight-blue {
+    color: #0062CC; 
+    font-weight: 600;
+}
+
+.address {
+    font-size: 16px;
+    color: #666;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.filter-text { /*Formato e idioma*/
+    font-size: 14px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+}
+
+/*Informacion de fecha para funciones*/
+.day-name { 
+    font-size: 14px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif; 
+}
+
+.day-num { 
+    font-size: 14px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+}
+
+/*Informacion de butacas*/
+.seat-legend {
+    font-size: 14px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    color: #333;
+}
+
+.legend-item {
+    display: flex;   
+    gap: 8px;                
+    font-size: 13px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    color: #333;
+    padding: 0;
+    margin: 0;
+}
+
+/*Informacion de horarios*/
+.format-title { /*tipo de formato de pelicula*/
+    font-size: 14px;
+    color: #666;
+    font-size: 600;
+}
+

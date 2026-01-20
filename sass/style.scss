@@ -1,0 +1,22 @@
+@use "utilities/mixin";
+@use "utilities/variables";
+
+@use "layout/footer";
+@use "layout/header";
+@use "layout/main-entradas";
+@use "layout/main-index";
+@use "layout/main-info-peli";
+@use "layout/main-login";
+@use "layout/main-signup";
+@use "layout/mediaqueries";
+
+@use "components/btn";
+@use "components/cards";
+@use "components/form";
+
+@use "base/reset";
+@use "base/tipografia-entradas";
+@use "base/tipografia-index";
+@use "base/tipografia-infopeliculas";
+@use "base/tipografia-login";
+@use "base/tipografia-signup";

@@ -1,0 +1,35 @@
+.split-screen {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+}
+
+/*Columna Izquierda: La Imagen*/
+.left-pane {
+    flex: 1;
+    display: flex;
+    background-image: url(../../image/login_imagen.jpg);
+    background-size: cover; 
+    background-position: center;
+}
+
+/*Columna Derecha: El Login*/
+.right-pane {
+    flex: 1; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    background-color: #F5F5F7;
+}
+
+/*link de crear cuenta*/
+.sign-up {
+    margin-top: 20px; 
+    text-align: center; 
+    font-size: 0.9rem;
+}
+
+.sign-up a{
+    color: #6750A4;
+    text-decoration: none;
+}
