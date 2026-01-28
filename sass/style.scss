@@ -1,6 +1,21 @@
+/* 1. Utilidades (Variables y Mixins primero) */
 @use "utilities/mixin";
 @use "utilities/variables";
 
+/* 2. Base (Reset y Tipografías) */
+@use "base/reset";
+@use "base/tipografia-entradas";
+@use "base/tipografia-index";
+@use "base/tipografia-infopeliculas";
+@use "base/tipografia-login";
+@use "base/tipografia-signup";
+
+/* 3. Componentes (Botones, Cards, Forms) */
+@use "components/btn";
+@use "components/cards";
+@use "components/form";
+
+/* 4. Layout (Estructuras principales) */
 @use "layout/footer";
 @use "layout/header";
 @use "layout/main-entradas";
@@ -8,15 +23,6 @@
 @use "layout/main-info-peli";
 @use "layout/main-login";
 @use "layout/main-signup";
+
+/* 5. Responsive (SIEMPRE AL FINAL para sobrescribir lo anterior) */
 @use "layout/mediaqueries";
-
-@use "components/btn";
-@use "components/cards";
-@use "components/form";
-
-@use "base/reset";
-@use "base/tipografia-entradas";
-@use "base/tipografia-index";
-@use "base/tipografia-infopeliculas";
-@use "base/tipografia-login";
-@use "base/tipografia-signup";

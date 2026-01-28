@@ -1,6 +1,10 @@
-/*Responsive Index*/
-@media (max-width: 400px) {
-    
+/* =========================================
+   RESPONSIVE UNIFICADO (Móvil - max-width: 400px)
+   ========================================= */
+
+@media (max-width: 500px) {
+
+    /* --- GLOBAL & NAVBAR --- */
     .navbar-menu {
         padding: 0 20px; 
     }
@@ -19,14 +23,14 @@
         z-index: 1001;
     }
 
-    /*botón hamburguesa*/
+    /* Botón Hamburguesa */
     .hamburger-label {
         display: block; 
         cursor: pointer;
         padding-right: 20px;
     }
 
-    /*menú desplegable*/
+    /* Menú Desplegable */
     .navbar-links-container {
         position: absolute;
         top: 80px;
@@ -59,17 +63,16 @@
         opacity: 1;
     }
 
-    /*Main*/
+    /* --- HOME / INDEX --- */
     .main-container {
         padding: 0 20px; 
     }
 
-    /*Carrusel*/
     .banner-img {
         height: 250px; 
     }
 
-    /*Cartelera*/
+    /* Cartelera */
     .billboard-header h2 {
         font-size: 24px; 
         font-weight: 700;
@@ -87,7 +90,7 @@
         display: none;
     }
 
-    /*Lista de Items*/
+    /* Lista de Items (Géneros) */
     .genre-list {
         display: flex;
         gap: 12px; 
@@ -102,9 +105,8 @@
         scrollbar-width: none; 
     }
 
-    /*Botones Inactivos*/
     .genre-item {
-        flex-shrink: 0; /*Impide que el botón se aplaste */
+        flex-shrink: 0; 
     }
 
     .genre-link {
@@ -126,7 +128,6 @@
         box-shadow: 0 4px 10px rgba(0,0,0,0.15);
     }
 
-    /*Hover*/
     .genre-link:active {
         transform: scale(0.95);
         background-color: #6750A4; 
@@ -138,7 +139,6 @@
         color: #6750A4; 
     }
     
-    /*Boton*/
     .button-container {
         text-align: center;
         margin-bottom: 50px;
@@ -149,13 +149,13 @@
         color: white;
     }
 
-    /*Cards*/
+    /* Cards de Películas */
     .movies-grid {
         grid-template-columns: 1fr; 
         justify-items: center; 
     }
 
-   .movie-card {
+    .movie-card {
         width: 100%; 
         max-width: 280px; 
     }
@@ -167,7 +167,187 @@
         max-width: 280px; 
     }
 
-    /*Fotter*/
+
+    /* --- ENTRADAS / CHECKOUT --- */
+    .content-grid {
+        grid-template-columns: 1fr; 
+    }
+        
+    .tickets-grid-2col {
+        grid-template-columns: 1fr; 
+    }
+        
+    .summary-card {
+        position: static; 
+    }
+
+
+    /* --- LOGIN --- */
+    .left-pane {
+        display: none; 
+    }
+
+    .right-pane {
+        width: 100%;
+        flex: none;
+    }
+
+
+    /* --- INFO PELICULA (Detalle y Horarios) --- */
+    .card-info-container {
+        padding: 50px 20px 40px 20px; 
+    }
+
+    .movie-card-info {
+        flex-direction: column;
+        width: 50%; /* Ojo: Revisa si en tu diseño original esto debía ser 100% en móvil */
+        height: auto; 
+    }
+
+    /* Columna Poster */
+    .poster-col {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+
+    .poster-col img {
+        width: auto; 
+        height: auto;
+    }
+
+    /* Columna Info */
+    .info-col {
+        border: none !important;
+        position: static; 
+        padding-bottom: 0;
+    }
+
+    .info-col::after {
+        position: relative !important; 
+        inset: unset !important; 
+        transform: none !important;
+    }
+
+    .movie-title {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .tags-container {
+        justify-content: center;
+    }
+
+    .details-col {
+        width: 100%;
+        padding: 0;
+    }
+
+    /* Sección Horarios y Fechas */
+    .schedule-container {
+        margin: 0px 15px;
+        width: 100%;
+    }
+
+    .schedule-header {
+        text-align: left; 
+        margin-bottom: 0px;
+    }
+
+    .schedule-header h1 {
+        font-size: 24px; 
+        margin-bottom: 5px;
+    }
+
+    .address {
+        font-size: 10px; 
+        text-align: left;
+    }
+
+    /* Filtros y Fechas */
+    .dropdown-filters {
+        display: flex;
+        justify-content: flex-start;
+        gap: 10px;
+        margin: 0px 0px;
+        width: 100%;
+    }
+
+    .date-selector {
+        display: flex;
+        justify-content: flex-start; 
+        overflow-x: auto;
+        padding-bottom: 10px;
+        width: 100%;
+        gap: 10px; 
+    }
+
+    .date-selector::-webkit-scrollbar {
+        display: none;
+    }
+
+    .date-btn {
+        flex: 0 0 auto; 
+    }
+
+    /* Leyenda de Butacas */
+    .legend-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start; 
+        gap: 15px;
+        margin: 0px 15px;
+        padding-left: 0; 
+    }
+
+    .seat-legend {
+        width: 100%;
+        text-align: left; 
+        margin-bottom: 10px;
+    }
+
+    .legend-item {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 0.9rem;
+    }
+
+    /* Grilla de Horarios */
+    .format-group {
+        padding-left: 0;
+        margin: 0px 15px;
+        width: 100%;
+    }
+
+    .format-title {
+        text-align: left;
+        width: 100%;
+    }
+
+    .time-buttons-row {
+        display: flex;
+        justify-content: flex-start; 
+        gap: 10px; 
+    }
+
+    /* Botón Comprar */
+    .purchase-btn {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .btn-buy {
+        width: 100%; 
+        max-width: none;
+        margin-top: 30px;
+        padding: 15px;
+    }
+
+
+    /* --- FOOTER GLOBAL --- */
     .footer-container {
         display: flex;
         flex-direction: column;
@@ -175,6 +355,7 @@
         text-align: center;  
         gap: 40px; 
         padding: 0 20px;
+        grid-template-columns: 1fr; /* Mantenido para override de grid si existe */
     }
 
     .footer-column {
@@ -218,269 +399,76 @@
         width: 44px; 
         height: 44px;
     }
-}
+    /* =========================
+       RESPONSIVE SIGN UP
+       ========================= */
 
+    .container-sign-up {
+        flex-direction: column; /* Por si el contenedor principal usa flex */
+        height: auto; /* Que la altura se ajuste al contenido */
+    }
 
-/*Responsive Entradas*/
-@media (max-width: 400px) { 
-    .content-grid {
-        grid-template-columns: 1fr; 
-    }
-        
-    .tickets-grid-2col {
-        grid-template-columns: 1fr; 
-    }
-        
-    .summary-card {
-        position: static; 
-    }
-}
-
-/*Responsive Login*/
-@media (max-width: 400px) {
-    
-    .left-pane {
+    /* 1. Ocultar la columna de la imagen */
+    .left-sign-up {
         display: none; 
     }
 
-    .right-pane {
+    /* 2. Expandir el formulario */
+    .right-sign-up {
         width: 100%;
         flex: none;
-    }
-}
-
-
-/*Responsive info-peli*/
-@media (max-width: 400px) {
-
-    .navbar-menu {
-        padding: 0 20px; 
+        padding: 20px; /* Un poco de aire a los costados */
     }
 
-    .navbar-logo {
-        position: absolute;
-        left: 20px;  
-        top: 50%;
-        transform: translateY(-50%);
-        z-index: 1001;
-        right: auto; 
+    .formbold-form-wrapper {
+        max-width: 100%; /* Asegurar que no tenga ancho fijo */
+        padding: 0;      /* Quitamos padding extra si lo tenía */
     }
 
-    .navbar-actions {
-        margin-left: auto; 
-        z-index: 1001;
+    /* 3. Acomodar los inputs dobles (Nombre/Apellido, Fecha/Tel) */
+    /* Transformamos la fila en una columna */
+    .formbold-input-flex {
+        display: flex;
+        flex-direction: column; /* Uno debajo del otro */
+        gap: 15px; /* Espacio entre ellos */
+        margin-bottom: 15px; /* Espacio antes del siguiente grupo */
     }
 
-    /*botón hamburguesa*/
-    .hamburger-label {
-        display: block; 
-        cursor: pointer;
-        padding-right: 20px;
-    }
-
-    /*menú desplegable*/
-    .navbar-links-container {
-        position: absolute;
-        top: 80px;
-        left: 0;
+    /* Aseguramos que los divs dentro ocupen todo el ancho */
+    .formbold-input-flex > div {
         width: 100%;
-        flex-direction: column;
-        align-items: center;
-        gap: 0;
-        background-color: rgba(255, 255, 255, 0.95);
-        backdrop-filter: blur(15px);
-        -webkit-backdrop-filter: blur(15px);
-        border-bottom: 1px solid rgba(0,0,0,0.1);
-        max-height: 0;
-        opacity: 0;
-        overflow: hidden;
-        transition: max-height 0.4s ease-in-out, opacity 0.4s ease-in-out;
-        z-index: 999;
+    }
+
+    /* Ajuste de inputs individuales */
+    .formbold-form-input {
+        width: 100%;
+    }
+
+    /* Títulos */
+    .register-title h2 {
+        font-size: 24px;
+        text-align: center;
     }
     
-    .nav-link {
-        width: 100%;
+    .register-title p {
         text-align: center;
-        padding: 20px 0;
-        font-size: 18px; 
-        border-bottom: 1px solid #333333;
+        margin-bottom: 20px;
     }
 
-    #menu-toggle:checked ~ .navbar-links-container {
-        max-height: 400px; 
-        opacity: 1;
-    }
-
-    /*MOVIE CARD (La ficha de la película)*/
-    .card-info-container {
-        padding: 50px 20px 40px 20px; 
-    }
-
-    .movie-card-info {
-        flex-direction: column;
-        width: 50%;
-        height: auto; 
-    }
-
-    /*Columna Poster*/
-    .poster-col {
-        width: 100%;
-        display: flex;
-        justify-content: center;
-        margin-bottom: 10px;
-    }
-
-    .poster-col img {
-        width: auto; 
-        height: auto;
-    }
-
-    /*Columna Info (Texto)*/
-    .info-col {
-        border: none !important;
-        position: static; 
-        padding-bottom: 0;
-    }
-
-    .info-col::after {
-        position: relative !important; 
-        inset: unset !important; 
-        transform: none !important;
-    }
-
-    .movie-title {
-        font-size: 14px;
+    /* Botón */
+    .formbold-btn {
         text-align: center;
-    }
-
-    .tags-container {
-        justify-content: center;
-    }
-
-    /* Ajuste Columna Detalles */
-    .details-col {
-        width: 100%;
-        padding: 0;
-    }
-
-    /*SECCIÓN HORARIOS Y FECHAS*/
-    .schedule-container {
-        margin: 0px 15px;
         width: 100%;
     }
-
-    .schedule-header {
-        text-align: left; 
-        margin-bottom: 0px;
-    }
-
-    .schedule-header h1 {
-        font-size: 24px; 
-        margin-bottom: 5px;
-    }
-
-    .address {
-        font-size: 10px; 
-        text-align: left;
-    }
-
-    /*BOTONES DE FILTRO (Formato/Idioma)*/
-    .dropdown-filters {
-        display: flex;
-        justify-content: flex-start;
-        gap: 10px;
-        margin: 0px 0px;
-        width: 100%;
-    }
-
-    /*SELECTOR DE DÍAS*/
-    .date-selector {
-        display: flex;
-        justify-content: flex-start; 
-        overflow-x: auto;
-        padding-bottom: 10px;
-        width: 100%;
-        gap: 10px; 
-    }
-
-    .date-selector::-webkit-scrollbar {
-        display: none;
-    }
-
-    .date-btn {
-        flex: 0 0 auto; 
-    }
-
-    /*DISPONIBILIDAD DE BUTACAS*/
-
-    .legend-container {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: flex-start; 
-        gap: 15px;
-        margin: 0px 15px;
-        padding-left: 0; 
-    }
-
-    .seat-legend {
-        width: 100%;
-        text-align: left; 
-        margin-bottom: 10px;
-    }
-
-    .legend-item {
-        display: flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 0.9rem;
-    }
-
     
-    /*GRILLA DE HORARIOS*/
-
-    .format-group {
-        padding-left: 0;
-        margin: 0px 15px;
+    .formbold-btn a {
+        display: block;
         width: 100%;
-    }
-
-    .format-title {
-        text-align: left;
-        width: 100%;
-    }
-
-    .time-buttons-row {
-        display: flex;
-        justify-content: flex-start; 
-        gap: 10px; 
-    }
-
-    /*BOTÓN COMPRAR*/
-    .purchase-btn {
-        width: 100%;
-        display: flex;
-        justify-content: center;
-    }
-
-    .btn-buy {
-        width: 100%; 
-        max-width: none;
-        margin-top: 30px;
-        padding: 15px;
-    }
-
-    /*FOOTER*/
-    .footer-container {
-        grid-template-columns: 1fr; 
-        text-align: center;
-        gap: 40px;
-    }
-
-    .footer-column {
-        align-items: center; 
-    }
-
-    .social-icons {
-        justify-content: center;
+        padding: 12px;
+        /* Asegúrate de que tenga estilos de botón si es un <a> */
+        background-color: #6750A4; 
+        color: white;
+        border-radius: 20px;
+        text-decoration: none;
     }
 }
