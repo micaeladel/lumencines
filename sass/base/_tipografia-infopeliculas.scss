@@ -1,107 +1,109 @@
+@use "../utilities/variables" as *;
+
 /*Card informacion de pelicula*/
 .movie-card-info {
     display: flex; 
-    background-color: #F8F8F4; 
-    color: #333333;
-    border-radius: 20px;
+    background-color: $bg-color; 
+    color: $text-primary;
+    border-radius: $border-radius-btn;
     overflow: hidden;
     max-width: 1200px;
     width: 90%;
     box-shadow: 0 10px 25px rgba(0,0,0,0.5);
-    font-family: 'Inter', sans-serif; 
+    font-family: $font-main; 
 }
 
 .movie-title {
     margin-top: 0;
     font-weight: 600;
     margin-bottom: 20px;
-    font-size: 32px;
-    color: #333333;
-    font-family: 'Inter', sans-serif; 
+    font-size: $font-size-h1;
+    color: $text-primary;
+    font-family: $font-main; 
 }
 
 .movie-description {
-    font-size: 14px;
+    font-size: $font-size-pill;
     line-height: 1.6;
-    color: #666;
+    color: $text-secondary;
     margin-bottom: 30px;
     flex-grow: 1;
 }
 
 .tag-yellow { /*etiquetas de genero y edad para ver la pelicula*/
-    background-color: #004999; 
-    color: #F8F8F4; 
+    background-color: $active-color; 
+    color: $bg-color; 
     padding: 5px 15px;
     border-radius: 10px;
     font-weight: 500;
-    font-size: 14px;
-    font-family: 'Inter', sans-serif;
+    font-size: $font-size-pill;
+    font-family: $font-main;
 }
 
 /*Informacion de funcion*/
 .schedule-header h1 {
-    font-size: 32px;
+    font-size: $font-size-h1;
     font-weight: 600;
-    font-family: 'Inter', sans-serif;
-    color: #333333;
+    font-family: $font-main;
+    color: $text-primary;
     margin: 0 0 10px 0;
 }
 
 .highlight-blue {
-    color: #0062CC; 
+    color: $accent-color; 
     font-weight: 600;
 }
 
 .address {
-    font-size: 16px;
-    color: #666;
+    font-size: $font-size-body;
+    color: $text-secondary;
     font-weight: 500;
     margin-bottom: 20px;
 }
 
 .filter-text { /*Formato e idioma*/
-    font-size: 14px;
+    font-size: $font-size-pill;
     font-weight: 500;
-    font-family: 'Inter', sans-serif;
+    font-family: $font-main;
     cursor: pointer;
 }
 
 /*Informacion de fecha para funciones*/
 .day-name { 
-    font-size: 14px;
+    font-size: $font-size-pill;
     font-weight: 500;
-    font-family: 'Inter', sans-serif; 
+    font-family: $font-main; 
 }
 
 .day-num { 
-    font-size: 14px;
+    font-size: $font-size-pill;
     font-weight: 500;
-    font-family: 'Inter', sans-serif;
+    font-family: $font-main;
 }
 
 /*Informacion de butacas*/
 .seat-legend {
-    font-size: 14px;
+    font-size: $font-size-pill;
     font-weight: 600;
-    font-family: 'Inter', sans-serif;
-    color: #333;
+    font-family: $font-main;
+    color: $text-primary;
 }
 
 .legend-item {
     display: flex;   
     gap: 8px;                
-    font-size: 13px;
+    font-size: $font-size-detail;
     font-weight: 500;
-    font-family: 'Inter', sans-serif;
-    color: #333;
+    font-family: $font-main;
+    color: $text-primary;
     padding: 0;
     margin: 0;
 }
 
 /*Informacion de horarios*/
 .format-title { /*tipo de formato de pelicula*/
-    font-size: 14px;
-    color: #666;
+    font-size: $font-size-pill;
+    color: $text-secondary;
     font-size: 600;
 }
 

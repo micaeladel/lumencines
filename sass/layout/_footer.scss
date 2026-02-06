@@ -1,7 +1,10 @@
+@use "../utilities/mixin" as *;
+@use "../utilities/variables" as *;
+
 .lumen-footer {
-    background-color: #F9F9F9; 
-    color: #333333;
-    font-family: 'Inter', sans-serif;
+    background-color: $bg-color; 
+    color: $text-primary;
+    font-family: $font-main;
     padding-top: 60px;
     border-top: 1px solid #E5E5E5; 
 }
@@ -16,9 +19,7 @@
 }
 
 .footer-column {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start; 
+    @include flex-content; 
 }
 
 .footer-logo {
@@ -29,20 +30,20 @@
 }
 
 .brand-slogan {
-    font-size: 14px;
-    color: #666666;
+    font-size: $font-size-pill;
+    color: $text-secondary;
     line-height: 1.5;
     margin: 0;
     gap: 76px;
 }
 
 .column-title {
-    font-size: 14px;
+    font-size: $font-size-pill;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.5px;
     margin-bottom: 20px;
-    color: #333333;
+    color: $text-primary;
 }
 
 .footer-links {
@@ -57,13 +58,13 @@
 
 .footer-links a {
     text-decoration: none;
-    color: #666666; 
-    font-size: 14px;
+    color: $text-secondary; 
+    font-size: $font-size-pill;
     transition: color 0.3s ease;
 }
 
 .footer-links a:hover {
-    color: #0062CC;
+    color: $accent-color;
 }
 
 .social-icons {
@@ -80,14 +81,14 @@
     background-color: #FFFFFF;
     border: 1px solid #E5E5E5;
     border-radius: 50%; 
-    color: #333333;
+    color: $text-primary;
     text-decoration: none;
     transition: all 0.3s ease;
 }
 
 .social-icons a:hover {
-    background-color: #E5F1FF;
-    color: #0062CC;
+    background-color: $hover-color;
+    color: $active-color;
     transform: translateY(-3px);
 }
 
@@ -101,6 +102,6 @@
 
 .footer-bottom p {
     margin: 0;
-    font-size: 12px;
-    color: #888888;
+    font-size: $font-size-detail;
+    color: $text-primary;
 }

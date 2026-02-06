@@ -1,3 +1,5 @@
+@use "../utilities/variables" as *;
+
 /*carrusel*/
 #carouselExampleIndicators {
     margin: 0px;
@@ -28,11 +30,11 @@
 }
 
 .genre-link:hover {
-    background-color: #E5F1FF; 
-    color: #0062CC; 
+    background-color: $hover-color; 
+    color: $accent-color; 
 }
 
 .genre-link.active {
-    background-color: #004999; 
-    color: #F8F8F4; 
+    background-color: $active-color; 
+    color: $bg-color; 
 }

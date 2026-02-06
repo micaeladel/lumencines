@@ -1,26 +1,50 @@
+@use "../utilities/variables" as *;
+
 /*Login*/
 .login-container {
     width: 100%;
-    max-width: 400px; 
+    max-width: 500px; 
     padding: 40px;
 }
 
 .input-group {
-    margin-bottom: 20px;
+    margin-bottom: 15px;
+    padding: 0; 
+    display: block;
 }
 
 .input-group label {
+    color: $text-secondary;
+    font-family: $font-main;
+    font-size: $font-size-detail;
+    line-height: 24px;
     display: block;
     margin-bottom: 5px;
-    color: #666; 
 }
 
-.input-group input {
+.input-group-form {
     width: 100%;
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: none;
+    padding: 13px 22px;
+    border-radius: 5px;
+    border: 1px solid transparent; 
+    background: $bg-color;
+    font-weight: 500;
+    font-size: $font-size-body;
+    font-family: $font-main;
+    transition: 0.3s ease, transform 0.1s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    color: $text-primary;
     outline: none;
+    resize: none;
+}
+
+.input-group > div {
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.input-group-form:focus {
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.05);
 }
 
 /*Signup*/
@@ -29,7 +53,7 @@
     width: 50%;
     justify-content: center; 
     align-items: center;     
-    background-color: #F5F5F7;
+    background-color: $bg-color;
     overflow-y: auto;
 }
 
@@ -68,13 +92,13 @@
 }
 
 .formbold-form-input:focus {
-    border-color: #6a64f1;
     box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.05);
   }
 
 .formbold-form-label {
-    color: #536387;
-    font-size: 14px;
+    color: $text-secondary;
+    font-family: $font-main;
+    font-size: $font-size-detail; 
     line-height: 24px;
     display: block;
     margin-bottom: 10px;
@@ -84,14 +108,14 @@
     display: flex;
     cursor: pointer;
     user-select: none;
-    font-size: 16px;
+    font-size: $font-size-body;
     line-height: 24px;
-    color: #536387;
+    color: $accent-color;
 }
 
 .formbold-checkbox-label a {
     margin-left: 5px;
-    color: #6a64f1;
+    color: $accent-color;
 }
 
 .formbold-input-checkbox {

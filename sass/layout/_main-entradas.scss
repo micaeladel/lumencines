@@ -1,3 +1,5 @@
+@use "../utilities/variables" as *;
+
 .top-nav {
     display: grid;
     grid-template-columns: 1fr 1fr; 
@@ -9,8 +11,8 @@
 .nav-icon {
     background: none;
     text-decoration: none;
-    border: 2px solid #0062CC;
-    color: #0062CC;
+    border: 2px solid $accent-color;
+    color: $accent-color;
     width: 30px; 
     height: 30px;
     border-radius: 50%;
@@ -31,16 +33,16 @@
 }
 
 .nav-icon:hover {
-    background-color: #E5F1FF;
-    color: #333333;
-    border-color: #333;
+    background-color: $bg-color;
+    color: $text-primary;
+    border-color: $text-primary;
     box-shadow: 0 5px 15px rgba(0,0,0,0.3);
 }
 
 .nav-icon:active {
-    background-color: #004999;
-    color:#F8F8F4;
-    border-color: #F8F8F4;
+    background-color: $active-color;
+    color:$bg-color;
+    border-color: $bg-color;
     transform: scale(0.98);
 }
 
@@ -58,19 +60,19 @@
 
 /*Box Contador entradas*/
 .ticket-card:hover .ticket-visual {
-    background-color: #E5F1FF;
+    background-color: $bg-color;
     transform: translateY(-2px);
 }
 
 .ticket-trigger:checked + .ticket-visual {
     border-color: rgba(255,255,255,0.5); 
-    background-color: #004999;
+    background-color: $active-color;
 }
 
 /*Cambiar 0 x 1*/
 .ticket-trigger:checked + .ticket-visual .count-display {
     font-size: 0;
-    color: #F8F8F4; 
+    color: $bg-color; 
 }
 
 .ticket-trigger:checked + .ticket-visual .count-display::after {
@@ -79,7 +81,7 @@
 }
 
 .ticket-trigger:checked + .ticket-visual .ctrl-btn {
-    color: #F8F8F4;
+    color: $bg-color;
 }
 
 /*Informacion de la pelicula y entradas*/

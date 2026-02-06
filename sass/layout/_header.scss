@@ -1,3 +1,5 @@
+@use "../utilities/variables" as *;
+
 .navbar-menu {
     display: flex;
     position: fixed;
@@ -36,15 +38,15 @@
 
 .nav-link {
     text-decoration: none;
-    color: #333333; 
-    font-size: 16px;
+    color: $text-primary; 
+    font-size: $font-size-body;
     font-weight: 500;
-    font-family: 'Inter', sans-serif;
+    font-family: $font-main;
     transition: color 0.3s ease;
 }
 
 .nav-link:hover {
-    color: #0062CC; 
+    color: $accent-color; 
 }
 
 .navbar-actions {
@@ -55,13 +57,13 @@
 
 .navbar-actions i {
     font-size: 18px;
-    color: #333333;
+    color: $text-primary;
     cursor: pointer;
     transition: transform 0.2s ease;
 }
 
 .navbar-actions i:hover {
-    color: #0062CC;
+    color: $accent-color;
     transform: scale(1.1);
 }
 

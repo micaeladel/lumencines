@@ -1,3 +1,5 @@
+@use "../utilities/variables" as *;
+
 /*Index*/
 .button-container {
     text-align: center;
@@ -5,27 +7,28 @@
 }
 
 .view-more-btn {
-    background-color: #0062CC; 
-    color: #F8F8F4;
+    background-color: $accent-color; 
+    color: $bg-color;
     border: none;
-    border-radius: 20px;
+    border-radius: $border-radius-btn;
     cursor: pointer;
     transition: background-color 0.3s ease, transform 0.1s ease;
-    font-size: 16px;
-    font-family: 'inter', sans-serif;
+    font-size: $font-size-body;
+    font-family: $font-size-body;
+    font-weight: 400;
     padding: 10px;
     width: 15%;
 }
 
 .view-more-btn:hover {
-    background-color: #E5F1FF;
-    color: #333333;
+    background-color: $hover-color;
+    color: $text-primary;
     box-shadow: 0 5px 15px rgba(0,0,0,0.3);
 }
 
 .view-more-btn:active {
-    background-color: #004999;
-    color: #F8F8F4;
+    background-color: $active-color;
+    color: $bg-color;
     transform: scale(0.98);
 }
 
@@ -35,38 +38,52 @@
 .ctrl-btn {
     width: 20px;
     text-align: center;
-    color: #333;
+    color: $text-primary;
     transition: color 0.2s;
     cursor: pointer;
 }
 
 .ctrl-btn:hover {
-    color: #E5F1FF; 
+    color: $hover-color; 
 }
 
 .ctrl-btn:active {
-    color: #004999; 
+    color: $active-color; 
     transform: scale(0.98);
 }
 
 /*Resumen de pelicula-tickets*/
+.btn-continue {
+    background-color: $accent-color;
+    color: $bg-color;
+    font-size: $font-size-body;
+    font-weight: 500;
+    font-family: $font-main;
+    border: none;
+    width: 100%;
+    padding: 15px;
+    border-radius: $border-radius-btn;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
 .btn-continue:hover {
-    background-color: #E5F1FF;
-    color: #333;
+    background-color: $hover-color;
+    color: $text-primary;
     transform: translateY(-2px);
 }
 
 .btn-continue:active {
-    background-color: #004999;
-    color: #E5F1FF;
+    background-color: $active-color;
+    color: $hover-color;
     transform: scale(0.98);
 }
 
 /*Info-peli*/
 /*Informacion de funcion*/
 .filter-btn {
-    background-color: #0062CC;
-    color: #F8F8F4;
+    background-color: $accent-color;
+    color: $bg-color;
     border: 2px solid transparent; 
     border-radius: 12px;
     min-width: 70px;
@@ -80,8 +97,8 @@
 }
 
 .filter-btn:hover {
-    background-color: #E5F1FF;
-    color: #333333;
+    background-color: $hover-color;
+    color: $text-primary;
 }
 
 /*Botones de fecha*/
@@ -92,8 +109,8 @@
 }
 
 .date-btn {
-    background-color:#0062CC;
-    color: #F8F8F4;
+    background-color:$accent-color;
+    color: $bg-color;
     border: 2px solid transparent;
     border-radius: 12px;
     padding: 10px 15px;
@@ -109,33 +126,33 @@
 }
 
 .date-btn:hover {
-    background-color: #E5F1FF;
-    color: #333333;
+    background-color: $hover-color;
+    color: $text-primary;
     transform: translateY(-2px);
 }
 
 .date-btn.selected {
-    background-color: #004999; 
-    color: #F8F8F4;
+    background-color: $active-color; 
+    color: $bg-color;
 }
 
 .date-btn:active {
-    background-color: #004999;
-    color: #F8F8F4;
+    background-color: $active-color;
+    color: $bg-color;
     transform: scale(0.98);
 }
 
 
 /*Botones de horario*/
 .time-btn {
-    background-color: #0062CC;
-    color: #F8F8F4;
+    background-color: $accent-color;
+    color: $bg-color;
     border: 1px solid transparent;
     border-radius: 8px;
     padding: 10px 16px;
-    font-size: 14px;
+    font-size: $font-size-pill;
     font-weight: 500;
-    font-family: 'Inter', sans-serif;
+    font-family: $font-size-pill;
     cursor: pointer;
     min-width: 110px;
     display: flex;
@@ -145,19 +162,19 @@
 }
 
 .time-btn:hover {
-    background-color: #E5F1FF;
-    color: #333333;
+    background-color: $hover-color;
+    color: $text-primary;
     transform: translateY(-2px);
 }
 
 .time-btn.selected {
-    background-color: #004999;
-    color: #F8F8F4;
+    background-color: $active-color;
+    color: $bg-color;
 }
 
 .time-btn:active {
-    background-color: #004999;
-    color: #F8F8F4;
+    background-color: $active-color;
+    color: $bg-color;
     transform: scale(0.98);
 }
 
@@ -169,14 +186,14 @@
 }
 
 .btn-buy {
-    background-color: #0062CC;
-    color: #F8F8F4;
+    background-color: $accent-color;
+    color: $bg-color;
     border: none;
     font-size: 16px;
     font-weight: 500;
-    font-family: 'Inter', sans-serif;
+    font-family: $font-main;
     padding: 15px 15px; 
-    border-radius: 20px;
+    border-radius: $border-radius-btn;
     cursor: pointer;
     transition: background-color 0.3s ease, transform 0.1s ease;
     width: 100%;
@@ -184,14 +201,14 @@
 }
 
 .btn-buy:hover {
-    background-color: #E5F1FF;
-    color: #333333;
+    background-color: $hover-color;
+    color: $text-primary;
     box-shadow: 0 5px 15px rgba(0,0,0,0.3);
 }
 
 .btn-buy:active {
-    background-color: #004999;
-    color: #F8F8F4;
+    background-color: $active-color;
+    color: $bg-color;
     transform: scale(0.98);
 }
 
@@ -200,42 +217,59 @@
 .btn-login {
     width: 100%;
     padding: 12px;
-    background-color: #6750A4; 
-    color: white;
+    background-color: $accent-color;
+    color: $bg-color;
     border: none;
-    border-radius: 30px;
+    border-radius: $border-radius-btn;
     cursor: pointer;
-    font-size: 1rem;
+    font-size: $font-size-body;
+    font-family: $font-main;
+    font-weight: 500;
     text-align: center;
     display: block;
     text-decoration: none;
-    transition-duration: 0.3s;
+    transition: all 0.2s ease;
 }
+
 .btn-login:hover {
-    background-color: #CCC2DC;
-    color: white;
+    background-color: $hover-color;
+    color: $text-primary;
+    transform: translateY(-2px);
+}
+
+.btn-login:active {
+    background-color: $active-color;
+    color: $bg-color;
+    transform: scale(0.98);
 }
 
 /*Signup*/
 .formbold-btn {
-    font-size: 1rem;
-    border-radius: 30px;
+    font-size: $font-size-body;
+    border-radius: $border-radius-btn;
     padding: 14px 25px;
     border: none;
     font-weight: 500;
     text-align: center;
-    background-color: #6750A4;
-    color: white;
+    background-color: $accent-color;
     cursor: pointer;
     margin-top: 25px;
+    transition: all 0.2s ease;
 }
 
 .formbold-btn a{
-    color: #ffffff;
+    color: $bg-color;
     text-decoration: none;
 }
 
 .formbold-btn:hover {
-    background-color: #CCC2DC;
-    color: #6750A4;
+    background-color: $hover-color;
+    color: $text-primary;
+    transform: translateY(-2px);
+}
+
+.formbold-btn:active {
+    background-color: $active-color;
+    color: $bg-color;
+    transform: scale(0.98);
 }

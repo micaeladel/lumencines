@@ -1,15 +1,22 @@
-.formbold-form-title h2 {
+@use "../utilities/variables" as *;
+
+.register-title h1 {
+    text-align: center;
     font-weight: 600;
-    font-size: 28px;
+    font-size: $font-size-h1;
+    font-family: $font-main;
     line-height: 34px;
-    color: #07074d;
+    color: $text-primary;
 }
 
-.formbold-form-title p {
-    font-size: 16px;
-    line-height: 24px;
-    color: #536387;
-    margin-top: 12px;
+.register-title p {
+    text-align: center; 
+    font-weight: 400;
+    font-size: $font-size-body;
+    font-family: $font-main;
+    line-height: 34px;
+    color: $text-secondary; 
+    margin-bottom: 20;
 }
 
 .formbold-form-input {
@@ -17,11 +24,14 @@
     width: 100%;
     padding: 13px 22px;
     border-radius: 5px;
-    border: 1px solid #dde3ec;
-    background: #ffffff;
+    border: 2px;
+    background: $bg-color;
     font-weight: 500;
-    font-size: 16px;
-    color: #536387;
+    font-size: $font-size-body;
+    font-family: $font-main;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    color: $text-secondary;
     outline: none;
     resize: none;
 }

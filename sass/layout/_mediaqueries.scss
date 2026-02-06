@@ -1,10 +1,6 @@
-/* =========================================
-   RESPONSIVE UNIFICADO (Móvil - max-width: 400px)
-   ========================================= */
+@use "../utilities/variables" as *;
 
 @media (max-width: 500px) {
-
-    /* --- GLOBAL & NAVBAR --- */
     .navbar-menu {
         padding: 0 20px; 
     }
@@ -55,7 +51,7 @@
         text-align: center;
         padding: 20px 0;
         font-size: 18px; 
-        border-bottom: 1px solid #333333;
+        border-bottom: 1px solid $text-primary;
     }
 
     #menu-toggle:checked ~ .navbar-links-container {
@@ -79,7 +75,7 @@
         margin: auto;
         padding: 0px;
         text-align:center;
-        color: #1A1A1A;
+        color: $text-primary;
     }
 
     .genre-label h5 {
@@ -112,31 +108,31 @@
     .genre-link {
         display: inline-block;
         text-decoration: none;
-        font-family: 'Inter', sans-serif;
-        font-size: 14px;
+        font-family: $font-main;
+        font-size: $font-size-pill;
         font-weight: 500;
         padding: 8px 20px;
         border-radius: 100px;
-        color: #1A1A1A;
+        color: $text-primary;
         border: 1px solid transparent; 
         transition: all 0.2s ease;
     }
 
     .genre-link.active {
-        background-color: #1A1A1A; 
-        color: #FFFFFF; 
+        background-color: $active-color; 
+        color: $bg-color; 
         box-shadow: 0 4px 10px rgba(0,0,0,0.15);
     }
 
     .genre-link:active {
         transform: scale(0.95);
-        background-color: #6750A4; 
-        color: white; 
+        background-color: $active-color; 
+        color: $bg-color; 
     }
 
     .genre-link:hover {
-        background-color: #e9ecef; 
-        color: #6750A4; 
+        background-color: $hover-color; 
+        color: $text-primary; 
     }
     
     .button-container {
@@ -145,8 +141,8 @@
     }
 
     .view-more-btn:hover {
-        background-color: #CCC2DC;
-        color: white;
+        background-color: $hover-color;
+        color: $text-primary;
     }
 
     /* Cards de Películas */
@@ -161,7 +157,7 @@
     }
     
     .movie-info {
-        font-size: 20px;
+        font-size: $font-size-h2;
         margin-top: 12px;
         width: 100%;
         max-width: 280px; 
@@ -200,7 +196,7 @@
 
     .movie-card-info {
         flex-direction: column;
-        width: 50%; /* Ojo: Revisa si en tu diseño original esto debía ser 100% en móvil */
+        width: 50%; 
         height: auto; 
     }
 
@@ -231,7 +227,7 @@
     }
 
     .movie-title {
-        font-size: 14px;
+        font-size: $font-size-pill;
         text-align: center;
     }
 
@@ -256,12 +252,12 @@
     }
 
     .schedule-header h1 {
-        font-size: 24px; 
+        font-size: $font-size-h1; 
         margin-bottom: 5px;
     }
 
     .address {
-        font-size: 10px; 
+        font-size: $font-size-detail; 
         text-align: left;
     }
 
@@ -311,7 +307,7 @@
         display: flex;
         align-items: center;
         gap: 5px;
-        font-size: 0.9rem;
+        font-size: $font-size-pill;
     }
 
     /* Grilla de Horarios */
@@ -355,7 +351,7 @@
         text-align: center;  
         gap: 40px; 
         padding: 0 20px;
-        grid-template-columns: 1fr; /* Mantenido para override de grid si existe */
+        grid-template-columns: 1fr;
     }
 
     .footer-column {
@@ -372,7 +368,7 @@
     }
 
     .column-title {
-        font-size: 16px; 
+        font-size: $font-size-body; 
         margin-bottom: 16px;
     }
 
@@ -381,7 +377,7 @@
     }
     
     .footer-links a {
-        font-size: 16px; 
+        font-size: $font-size-body; 
         padding: 5px 0; 
         display: block;
     }
@@ -404,49 +400,46 @@
        ========================= */
 
     .container-sign-up {
-        flex-direction: column; /* Por si el contenedor principal usa flex */
-        height: auto; /* Que la altura se ajuste al contenido */
+        flex-direction: column; 
+        height: auto; 
     }
 
-    /* 1. Ocultar la columna de la imagen */
     .left-sign-up {
         display: none; 
     }
 
-    /* 2. Expandir el formulario */
+
     .right-sign-up {
         width: 100%;
         flex: none;
-        padding: 20px; /* Un poco de aire a los costados */
+        padding: 20px; 
     }
 
     .formbold-form-wrapper {
-        max-width: 100%; /* Asegurar que no tenga ancho fijo */
-        padding: 0;      /* Quitamos padding extra si lo tenía */
+        max-width: 100%; 
+        padding: 0;      
     }
 
-    /* 3. Acomodar los inputs dobles (Nombre/Apellido, Fecha/Tel) */
-    /* Transformamos la fila en una columna */
     .formbold-input-flex {
         display: flex;
-        flex-direction: column; /* Uno debajo del otro */
-        gap: 15px; /* Espacio entre ellos */
-        margin-bottom: 15px; /* Espacio antes del siguiente grupo */
+        flex-direction: column; 
+        gap: 15px; 
+        margin-bottom: 15px; 
     }
 
-    /* Aseguramos que los divs dentro ocupen todo el ancho */
+    
     .formbold-input-flex > div {
         width: 100%;
     }
 
-    /* Ajuste de inputs individuales */
+    
     .formbold-form-input {
         width: 100%;
     }
 
     /* Títulos */
     .register-title h2 {
-        font-size: 24px;
+        font-size: $font-size-h2;
         text-align: center;
     }
     
@@ -465,10 +458,9 @@
         display: block;
         width: 100%;
         padding: 12px;
-        /* Asegúrate de que tenga estilos de botón si es un <a> */
-        background-color: #6750A4; 
-        color: white;
-        border-radius: 20px;
+        background-color: $accent-color; 
+        color: $bg-color;
+        border-radius: $border-radius-btn;
         text-decoration: none;
     }
 }

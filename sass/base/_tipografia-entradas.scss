@@ -1,41 +1,43 @@
+@use "../utilities/variables" as *;
+
 /*Grid principal (Columna izquierda)*/
 .tickets-section h1 {
     margin: 0;
-    color: #333333;
-    font-size: 32px;
+    color: $text-primary;
+    font-size: $font-size-h1;
     font-weight: 500;
-    font-family: 'Inter', sans-serif;
+    font-family: $font-main;
 }
 
 .tickets-section .subtitle {
-    color: #666;
-    font-size: 16px;
+    color: $text-secondary;
+    font-size: $font-size-body;
     font-weight: 500;
-    font-family: 'Inter', sans-serif;
+    font-family: $font-main;
     margin-bottom: 40px;
 }
 
 .category-group h3 {
-    color: #333;
-    font-size: 14px;
+    color: $text-primary;
+    font-size: $font-size-pill;
     font-weight: 600;
-    font-family: 'Inter', sans-serif;
+    font-family: $font-main;
     margin-bottom: 15px; 
 }
 
 /*Cards entradas*/
 .ticket-name {
-    color: #333;
-    font-size: 12px;
+    color: $text-primary;
+    font-size: $font-size-detail;
     font-weight: 600;
-    font-family: 'Inter', sans-serif;
+    font-family: $font-main;
 }
 
 .ticket-desc {
-    color: #333;
-    font-size: 12px;
+    color: $text-primary;
+    font-size: $font-size-detail;
     font-weight: 500;
-    font-family: 'Inter', sans-serif;
+    font-family: $font-main;
     margin-top: 4px;
 }
 
@@ -44,19 +46,19 @@
     display: grid;
     grid-template-columns: auto auto auto; 
     align-items: center;
-    color: #333;
-    font-size: 16px;
-    font-family: 'Inter', sans-serif;
+    color: $text-primary;
+    font-size: $font-size-body;
+    font-family: $font-main;
     gap: 12px;
     font-weight: 700;
 }
 
 /*Grid principal (Columna derecha)*/
 .summary-card h4 {
-    color: #333;
-    font-size: 16px;
+    color: $text-primary;
+    font-size: $font-size-body;
     font-weight: 600;
-    font-family: 'Inter', sans-serif;
+    font-family: $font-main;
     margin-top: 0;
     margin-bottom: 20px;
 }
@@ -64,65 +66,52 @@
 /*Resumen de la pelicula y entradas*/
 .detail-block .label {
     display: block;
-    color: #333;
-    font-size: 13px;
+    color: $text-primary;
+    font-size: $font-size-detail;
     font-weight: 600;
-    font-family: 'Inter', sans-serif;
+    font-family: $font-main;
 }
 
 .detail-block .value {
     align-content: start; 
-    color: #333;
-    font-size: 12px;
+    color: $text-primary;
+    font-size: $font-size-detail;
     font-weight: 500;
-    font-family: 'Inter', sans-serif;
+    font-family: $font-main;
     margin: 2px;
 }
 
 /*Entradas Seleccionadas*/
 .selected-items h4 {
-    color: #333;
-    font-size: 16px;
+    color: $text-primary;
+    font-size: $font-size-body;
     font-weight: 600;
-    font-family: 'Inter', sans-serif;
+    font-family: $font-main;
     margin: 10px 0px;
 }
 
 .item-row {
     display: grid;
-    border-bottom: 1px solid #0062CC;
+    border-bottom: 1px solid $accent-color;
     grid-template-columns: 1fr auto;
-    color: #333;
-    font-size: 13px;
+    color: $text-primary;
+    font-size: $font-size-detail;
     font-weight: 500;
-    font-family: 'Inter', sans-serif;
+    font-family: $font-main;
     margin-bottom: 10px;
 }
 
 /*Footer del resumen de entradas*/
 .total-row {
     display: grid;
-    border-bottom: 1px solid #0062CC;
+    border-bottom: 1px solid $accent-color;
     grid-template-columns: 1fr auto; 
     align-items: center;
-    color: #333;
-    font-size: 14px;
+    color: $text-primary;
+    font-size: $font-size-pill;
     font-weight: 600;
-    font-family: 'Inter', sans-serif;
+    font-family: $font-main;
     margin-bottom: 20px;
 }
 
-.btn-continue {
-    background-color: #0062CC;
-    color: #F8F8F4;
-    font-size: 16px;
-    font-weight: 500;
-    font-family: 'Inter', sans-serif;
-    border: none;
-    width: 100%;
-    padding: 15px;
-    border-radius: 20px;
-    cursor: pointer;
-    transition: all 0.2s ease;
-}
 

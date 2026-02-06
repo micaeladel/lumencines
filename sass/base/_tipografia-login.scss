@@ -1,6 +1,45 @@
+@use "../utilities/variables" as *;
+
 .login-title {
-    text-align: center;
-    font-size: 2rem;
-    color: #333;
-    margin-bottom: 10px;
+    text-align: center; 
+    font-weight: 600;
+    font-size: $font-size-h1;
+    font-family: $font-main;
+    line-height: 34px;
+    color: $text-primary; 
+    margin-bottom: 0;
+}
+
+.login-subtitle {
+    text-align: center; 
+    font-weight: 400;
+    font-size: $font-size-body;
+    font-family: $font-main;
+    line-height: 34px;
+    color: $text-secondary; 
+    margin-bottom: 10;
+}
+
+.sign-up {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    padding: 10px 5px;
+    gap: 5px;
+}
+
+.sign-up a {
+    font-weight: 600;
+    font-size: $font-size-pill; 
+    font-family: $font-main;
+    color: $accent-color; 
+    text-decoration: none;
+}
+
+.sign-up p {
+    margin: 0; 
+    font-weight: 400;
+    font-size: $font-size-detail;
+    font-family: $font-main;
+    color: $text-secondary; 
 }

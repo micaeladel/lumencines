@@ -1,8 +1,8 @@
-/* 1. Utilidades (Variables y Mixins primero) */
+/*Utilidades*/
 @use "utilities/mixin";
 @use "utilities/variables";
 
-/* 2. Base (Reset y Tipografías) */
+/*Base*/
 @use "base/reset";
 @use "base/tipografia-entradas";
 @use "base/tipografia-index";
@@ -10,12 +10,12 @@
 @use "base/tipografia-login";
 @use "base/tipografia-signup";
 
-/* 3. Componentes (Botones, Cards, Forms) */
+/*Componentes*/
 @use "components/btn";
 @use "components/cards";
 @use "components/form";
 
-/* 4. Layout (Estructuras principales) */
+/*Layout*/
 @use "layout/footer";
 @use "layout/header";
 @use "layout/main-entradas";
@@ -24,5 +24,5 @@
 @use "layout/main-login";
 @use "layout/main-signup";
 
-/* 5. Responsive (SIEMPRE AL FINAL para sobrescribir lo anterior) */
+/*Responsive*/
 @use "layout/mediaqueries";
